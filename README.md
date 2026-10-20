@@ -37,7 +37,7 @@ Funcionalidades previstas:
 ---
 
 ## Estrutura de Diretórios
-
+```
 CinePrinho/
 ├── src/
 │   ├── index.html
@@ -66,7 +66,7 @@ CinePrinho/
 │       ├── img/
 │       └── icons/
 └── README.md
-
+```
 ---
 
 ## Responsabilidade dos Arquivos
