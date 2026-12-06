@@ -1,0 +1,49 @@
+/* Pesquisa e catálogo de filmes */
+#pesquisa {
+    width: 100%;
+    padding: 15px;
+    margin: 25px 0;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    background-color: var(--cor-card);
+    color: var(--cor-texto);
+    font-size: 16px;
+}
+
+#catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.filme-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cor-card);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.filme-card img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    background-color: #353743;
+}
+
+.filme-card h3 { padding: 15px; }
+.filme-card p { padding: 0 15px; color: var(--cor-dourado); }
+
+.filme-card button {
+    margin: auto 15px 15px;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--cor-dourado);
+    color: var(--cor-fundo);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.filme-card button:hover { background-color: #f5cb87; }

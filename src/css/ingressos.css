@@ -1,0 +1,156 @@
+
+#lista-ingressos {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 350px), 1fr)
+    );
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* Estrutura do bilhete */
+
+.bilhete {
+    background-color: #f5ebd8;
+    color: #292524;
+    border-radius: 12px;
+    overflow: hidden;
+    max-width: 650px;
+}
+
+.bilhete-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px 20px;
+    background-color: #e7dac1;
+    color: #78716c;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Informações do filme */
+
+.bilhete-conteudo {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 25px;
+}
+
+.bilhete-poster {
+    width: 100px;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 6px;
+    background-color: #e7dac1;
+}
+
+.bilhete-dados {
+    flex: 1;
+}
+
+.bilhete-dados h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.bilhete-dados p {
+    font-size: 15px;
+    margin: 8px 0;
+    color: #57534e;
+}
+
+.bilhete-valor {
+    display: block;
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+/* Área destacável do ingresso */
+
+.bilhete-acoes {
+    position: relative;
+    display: flex;
+    gap: 12px;
+    padding: 20px;
+    border-top: 2px dashed #b5aa96;
+}
+
+.bilhete-acoes::before,
+.bilhete-acoes::after {
+    content: "";
+    position: absolute;
+    top: -12px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: var(--cor-fundo, #14151b);
+}
+
+.bilhete-acoes::before {
+    left: -11px;
+}
+
+.bilhete-acoes::after {
+    right: -11px;
+}
+
+/* Botões */
+
+.bilhete-acoes button {
+    flex: 1;
+    padding: 12px;
+    border-radius: 6px;
+    background-color: transparent;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-alterar {
+    border: 1px solid #78716c;
+    color: #292524;
+}
+
+.btn-alterar:hover {
+    background-color: #e7dac1;
+}
+
+.btn-alterar:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-cancelar {
+    border: 1px solid #b91c1c;
+    color: #b91c1c;
+}
+
+.btn-cancelar:hover {
+    background-color: #b91c1c;
+    color: white;
+}
+
+/* Telas menores */
+
+@media (max-width: 480px) {
+    .bilhete-conteudo {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .bilhete-poster {
+        width: 75px;
+    }
+
+    .bilhete-dados h3 {
+        font-size: 18px;
+    }
+
+    .bilhete-acoes {
+        flex-wrap: wrap;
+    }
+}
